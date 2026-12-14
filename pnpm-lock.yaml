@@ -11,7 +11,7 @@ specifiers:
   '@typescript-eslint/parser': 7.18.0
   '@vitest/coverage-v8': ^3.0.0
   eslint: 8.57.1
-  eslint-config-prettier: 10.1.8
+  eslint-config-prettier: 10.2.0
   eslint-plugin-import: 2.32.0
   eslint-plugin-prettier: 5.5.7
   husky: 9.1.7
@@ -31,9 +31,9 @@ devDependencies:
   '@typescript-eslint/parser': mirrors.tencent.com/@typescript-eslint/parser/7.18.0_c3chdd2it6hsjvbnyur5kul6oq
   '@vitest/coverage-v8': 3.0.1_vitest@3.2.7
   eslint: 8.57.1
-  eslint-config-prettier: 10.1.8_eslint@8.57.1
+  eslint-config-prettier: 10.2.0_eslint@8.57.1
   eslint-plugin-import: 2.32.0_olfayynnbksof5apoph6f3agwq
-  eslint-plugin-prettier: 5.5.7_yglzpftql7br2dyro7wpmk4quy
+  eslint-plugin-prettier: 5.5.7_yetvlohzc5xlyegamzie4bsoku
   husky: 9.1.7
   lint-staged: 17.6.0
   prettier: 3.9.10
@@ -2134,8 +2134,8 @@ packages:
     engines: {node: '>=12'}
     dev: true
 
-  /eslint-config-prettier/10.1.8_eslint@8.57.1:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  /eslint-config-prettier/10.2.0_eslint@8.57.1:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2219,7 +2219,7 @@ packages:
       - supports-color
     dev: true
 
-  /eslint-plugin-prettier/5.5.7_yglzpftql7br2dyro7wpmk4quy:
+  /eslint-plugin-prettier/5.5.7_yetvlohzc5xlyegamzie4bsoku:
     resolution: {integrity: sha512-WjHyn3GrFd+ZR0rzsLiM4zJZ35PZMOE0SUIxzGmnWNG0126yNfJKJzObmmkYDwHJfGlkz3PSlzyG9ez/LJntwg==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
@@ -2234,7 +2234,7 @@ packages:
         optional: true
     dependencies:
       eslint: 8.57.1
-      eslint-config-prettier: 10.1.8_eslint@8.57.1
+      eslint-config-prettier: 10.2.0_eslint@8.57.1
       prettier: 3.9.10
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
